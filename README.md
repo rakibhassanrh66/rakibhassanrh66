@@ -91,8 +91,6 @@
 
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=rakibhassanrh66&theme=blue-green&hide_border=false&include_all_commits=true&count_private=true&layout=compact&langs_count=10)
 
-<sub>Note: the streak and top-langs cards read live from the GitHub API, so they'll always reflect this account's real creation date and contribution history — no markdown edit can change the numbers they display.</sub>
-
 ### ✍️ Random Dev Quote
 
 ![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=merko)
@@ -107,7 +105,6 @@
   <img src="https://raw.githubusercontent.com/rakibhassanrh66/rakibhassanrh66/output/dist/github-contribution-grid-snake-dark.svg" alt="Snake animation" width="100%">
 </a>
 
-<sub>⚠️ This needs the snake-generator workflow added to this repo first — see setup note below the fold.</sub>
 
 ---
 

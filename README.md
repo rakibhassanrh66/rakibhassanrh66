@@ -2,17 +2,17 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=soft&color=0:0f172a,100:14b8a6&height=180&section=header&text=Rakib%20Hassan&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Flutter%20Developer%20%C2%B7%20Offensive%20Security%20%C2%B7%20Network%20Enthusiast&descAlignY=58&descSize=16&descColor=e2e8f0)
 
-</div>
-
 ## 💫 About Me
 
-- 🔭 I'm currently working on **Flutter** and **offensive security**
-- 🌱 I'm currently learning **Quantum Computing** and **Reverse Engineering**
-- ⚡ Fun fact: I'm not the most talented or brilliant person out there. I'm learning... and I will be.
+🔭 I'm currently working on **Flutter** and **offensive security**
+<br/>
+🌱 I'm currently learning **Quantum Computing** and **Reverse Engineering**
+<br/>
+⚡ Fun fact: I'm not the most talented or brilliant person out there. I'm learning... and I will be.
+<br/>
+🕰️ Coding since 2018 — I lost the credentials to my original GitHub account and had to rebuild this profile from scratch, so the account itself is newer even though the journey isn't.
 
 ## 🌐 Connect
-
-<div align="center">
 
 <a href="https://github.com/rakibhassanrh66" target="_blank">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -32,8 +32,6 @@
 <a href="mailto:rakibhassan.rh66@protonmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" />
 </a>
-
-</div>
 
 ## 💻 Tech Stack
 
@@ -87,17 +85,13 @@
 
 ## 📊 GitHub Stats
 
-<div align="center">
-
 ![](https://github-readme-stats.shion.dev/api?username=rakibhassanrh66&theme=blue-green&hide_border=false&include_all_commits=true&count_private=true)
 
 ![](https://streak-stats.demolab.com/?user=rakibhassanrh66&theme=blue-green&hide_border=false)
 
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=rakibhassanrh66&theme=blue-green&hide_border=false&include_all_commits=true&count_private=true&layout=compact&langs_count=10)
 
-</div>
-
-> Note: the top-languages card only counts languages GitHub can detect per-repo (and skips forks by default). If a language you use a lot isn't showing up, it usually means it only appears in a forked repo or a repo GitHub doesn't attribute correctly — worth double-checking your repo list if something's missing.
+<sub>Note: the streak and top-langs cards read live from the GitHub API, so they'll always reflect this account's real creation date and contribution history — no markdown edit can change the numbers they display.</sub>
 
 ### ✍️ Random Dev Quote
 
@@ -109,13 +103,13 @@
 
 ## 🐍 Contribution Snake
 
-<a href="https://github.com/rakibhassanrh66/rakibhassanrh66/blob/output/github-contribution-grid-snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/rakibhassanrh66/rakibhassanrh66/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" width="100%">
+<a href="https://github.com/rakibhassanrh66/rakibhassanrh66/blob/output/dist/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/rakibhassanrh66/rakibhassanrh66/output/dist/github-contribution-grid-snake-dark.svg" alt="Snake animation" width="100%">
 </a>
 
----
+<sub>⚠️ This needs the snake-generator workflow added to this repo first — see setup note below the fold.</sub>
 
-<div align="center">
+---
 
 [![](https://komarev.com/ghpvc/?username=rakibhassanrh66&icon=6&color=4)](https://visitcount.itsvg.in)
 
@@ -123,6 +117,8 @@
 
 [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/rakibhassa9)
 
-</div>
+<sub>Built on hard work and a bit of talent — <strong>Rakib Hassan</strong></sub>
 
 ![Footer](https://capsule-render.vercel.app/api?type=soft&color=0:14b8a6,100:0f172a&height=100&section=footer)
+
+</div>

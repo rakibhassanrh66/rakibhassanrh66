@@ -1,122 +1,127 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=soft&color=0:0f172a,100:14b8a6&height=200&section=header&text=Rakib%20Hassan&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Security%20Analyst%20%C2%B7%20Network%20Engineer%20%C2%B7%20Software%20Developer&descAlignY=58&descSize=16&descColor=e2e8f0)
-
-<a href="https://raw.githubusercontent.com/rakibhassan66/rakibhassan66/output/github-contribution-grid-snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/ShrekBytes/ShrekBytes/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" width="100%">
-</a>
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;pause=1200&amp;color=14B8A6&amp;center=true&amp;vCenter=true&amp;width=560&amp;lines=CCNA+%7C+Security+Analyst;Network+Engineer;Software%2C+Game+%26+Web+Developer" alt="Typing SVG" />
-</a>
+![Header](https://capsule-render.vercel.app/api?type=soft&color=0:0f172a,100:14b8a6&height=180&section=header&text=Rakib%20Hassan&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Flutter%20Developer%20%C2%B7%20Offensive%20Security%20%C2%B7%20Network%20Enthusiast&descAlignY=58&descSize=16&descColor=e2e8f0)
 
 </div>
 
-<p align="center">
-  <em>Yearning to gaze upon her before I sleep forever, to feel the reality of our love beyond dreams &mdash; <strong>Zeny</strong>.</em>
-</p>
+## 💫 About Me
 
-<p align="center">
-  🖥️ <a href="https://rakibhassanrh66.vercel.app" target="_blank"><strong>Portfolio · ESNAI</strong></a>
-  &nbsp;·&nbsp;
-  ✉️ <a href="mailto:rakibhassan.rh66@protonmail.com"><strong>Contact Me</strong></a>
-  &nbsp;·&nbsp;
-  🤝 <em>Open to collaborating on AI safety &amp; preventing AI-driven catastrophe</em>
-</p>
+- 🔭 I'm currently working on **Flutter** and **offensive security**
+- 🌱 I'm currently learning **Quantum Computing** and **Reverse Engineering**
+- ⚡ Fun fact: I'm not the most talented or brilliant person out there. I'm learning... and I will be.
+
+## 🌐 Connect
 
 <div align="center">
 
-<a href="https://www.github.com/rakibhassan66" target="_blank" rel="noreferrer">
-  <img src="https://img.shields.io/github/followers/rakibhassan66?logo=github&amp;style=for-the-badge&amp;color=14b8a6&amp;labelColor=0f172a" alt="GitHub Followers" />
+<a href="https://github.com/rakibhassanrh66" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
-<img src="https://komarev.com/ghpvc/?username=rakibhassan66&amp;label=Profile+Views&amp;color=14b8a6&amp;style=for-the-badge&amp;labelColor=0f172a" alt="Profile Views" />
-
-</div>
-
----
-
-### 🌐 Connect
-
-<div align="center">
-
-<a href="https://github.com/rakibhassan66" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
-</a>
-<a href="https://www.linkedin.com/in/rakibhassan66/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
+<a href="https://www.linkedin.com/in/rakibhassan66" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="https://www.instagram.com/rakibhassan.rh66" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" />
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
 </a>
 <a href="https://t.me/deadbrat" target="_blank">
-  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram" />
+  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+</a>
+<a href="https://rakibhassanrh66.vercel.app" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-14b8a6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
+<a href="mailto:rakibhassan.rh66@protonmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" />
 </a>
 
 </div>
 
----
+## 💻 Tech Stack
 
-### 🧰 Core Skills
+**Languages**
+
+![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=plastic&logo=dart&logoColor=white) ![Python](https://img.shields.io/badge/python-3776AB.svg?style=plastic&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-F7DF1E.svg?style=plastic&logo=javascript&logoColor=black) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=plastic&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=plastic&logo=ruby&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=plastic&logo=kotlin&logoColor=white)
+
+**Mobile & Frontend**
+
+![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=plastic&logo=Flutter&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=plastic&logo=next.js&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=plastic&logo=bootstrap&logoColor=white) ![Framework7](https://img.shields.io/badge/framework7-%23EE350F.svg?style=plastic&logo=framework7&logoColor=white)
+
+**Backend & Runtime**
+
+![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=plastic&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=plastic&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=plastic&logo=flask&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=plastic&logo=npm&logoColor=white)
+
+**Databases**
+
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=plastic&logo=mariadb&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=plastic&logo=Prisma&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=plastic&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=plastic&logo=sqlite&logoColor=white)
+
+**Cloud & Hosting**
+
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=plastic&logo=microsoftazure&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=plastic&logo=google-cloud&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=plastic&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%2346E3B7.svg?style=plastic&logo=render&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=plastic&logo=Cloudflare&logoColor=white)
+
+**Servers & DevOps**
+
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=plastic&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=plastic&logo=kubernetes&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=plastic&logo=apache&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=plastic&logo=apache-tomcat&logoColor=black) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=plastic&logo=nginx&logoColor=white)
+
+**Version Control & CI/CD**
+
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=plastic&logo=githubactions&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=plastic&logo=gitlab&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=plastic&logo=gitlab&logoColor=white) ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=plastic&logo=bitbucket&logoColor=white) ![Gitea](https://img.shields.io/badge/Gitea-34495E?style=plastic&logo=gitea&logoColor=5D9425) ![Gitpod](https://img.shields.io/badge/gitpod-f06611.svg?style=plastic&logo=gitpod&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=plastic&logo=cmake&logoColor=white) ![Fastlane](https://img.shields.io/badge/fastlane-%2382bd4e.svg?style=plastic&logo=fastlane&logoColor=black) ![CloudBees](https://img.shields.io/badge/CloudBees-1997B5&?logo=cloudbees&logoColor=white&style=plastic) ![CodeCov](https://img.shields.io/badge/codecov-%23ff0077.svg?style=plastic&logo=codecov&logoColor=white) ![SonarLint](https://img.shields.io/badge/SonarLint-CB2029?style=plastic&logo=SONARLINT&logoColor=white) ![Cypress](https://img.shields.io/badge/-cypress-%23E5E5E5?style=plastic&logo=cypress&logoColor=058a5e) ![Sentry](https://img.shields.io/badge/sentry-%23362D59.svg?style=plastic&logo=sentry&logoColor=white)
+
+**Security & Networking**
+
+![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=plastic&logo=cisco&logoColor=black) ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=plastic&logo=kalilinux&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=plastic&logo=wireshark&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=plastic&logo=nmap&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=plastic&logo=linux&logoColor=black) ![Bitwarden](https://img.shields.io/badge/bitwarden-%23175DDC.svg?style=plastic&logo=bitwarden&logoColor=white)
+
+**Data Science & ML**
+
+![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=plastic&logo=numpy&logoColor=blue) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=plastic&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=plastic&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=plastic&logo=scikit-learn&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=plastic&logo=scipy&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=plastic&logo=TensorFlow&logoColor=white)
+
+**Game Dev & Graphics**
+
+![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=plastic&logo=unity&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=plastic&logo=unrealengine&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-white?logo=OpenGL&style=plastic) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=plastic&logo=nVIDIA&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=plastic&logo=Arduino&logoColor=white)
+
+**Design Tools**
+
+![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=plastic&logo=adobe&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=plastic&logo=adobe%20photoshop&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=plastic&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=plastic&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=plastic&logo=Adobe%20XD&logoColor=FF61F6) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=plastic&logo=gimp&logoColor=FFFFFF)
+
+**Productivity**
+
+![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=plastic&logo=notion&logoColor=white)
+
+## 📊 GitHub Stats
 
 <div align="center">
 
-**Security &amp; Networking**
-<br/>
-<img src="https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&amp;logo=cisco&amp;logoColor=white" alt="Cisco"/>
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&amp;logo=wireshark&amp;logoColor=white" alt="Wireshark"/>
-<img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&amp;logo=kalilinux&amp;logoColor=white" alt="Kali Linux"/>
-<img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square&amp;logo=nmap&amp;logoColor=white" alt="Nmap"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=black" alt="Linux"/>
+![](https://github-readme-stats.shion.dev/api?username=rakibhassanrh66&theme=blue-green&hide_border=false&include_all_commits=true&count_private=true)
 
-**Languages &amp; Frameworks**
-<br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&amp;logo=dart&amp;logoColor=white" alt="Dart"/>
-<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&amp;logo=flutter&amp;logoColor=white" alt="Flutter"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js"/>
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&amp;logo=supabase&amp;logoColor=white" alt="Supabase"/>
-<img src="https://img.shields.io/badge/Unity-000000?style=flat-square&amp;logo=unity&amp;logoColor=white" alt="Unity"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git"/>
+![](https://streak-stats.demolab.com/?user=rakibhassanrh66&theme=blue-green&hide_border=false)
 
-<sub>Send me your exact stack and I'll swap in the real list.</sub>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=rakibhassanrh66&theme=blue-green&hide_border=false&include_all_commits=true&count_private=true&layout=compact&langs_count=10)
 
 </div>
 
----
+> Note: the top-languages card only counts languages GitHub can detect per-repo (and skips forks by default). If a language you use a lot isn't showing up, it usually means it only appears in a forked repo or a repo GitHub doesn't attribute correctly — worth double-checking your repo list if something's missing.
 
-### 📊 GitHub Stats
+### ✍️ Random Dev Quote
 
-<div align="center">
+![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=merko)
 
-<img src="https://github-readme-stats.vercel.app/api?username=rakibhassan66&amp;show_icons=true&amp;hide=commits,issues&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub Stats" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rakibhassan66&amp;layout=compact&amp;langs_count=8&amp;theme=tokyonight&amp;hide_border=true" alt="Top Languages" height="165"/>
+### 🔝 Top Contributed Repo
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=rakibhassan66&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub Streak" />
+![](https://github-contributor-stats.vercel.app/api?username=rakibhassanrh66&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
-<img src="https://github-profile-trophy.vercel.app/?username=rakibhassan66&amp;theme=tokyonight&amp;no-frame=true&amp;no-bg=true&amp;margin-w=8&amp;column=7" alt="Trophies" />
+## 🐍 Contribution Snake
 
-</div>
-
----
-
-### ☕ Support My Work
-
-<div align="center">
-
-<a href="https://www.buymeacoffee.com/rakibhassa9" target="_blank">
-  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="180" alt="Buy Me A Coffee" />
+<a href="https://github.com/rakibhassanrh66/rakibhassanrh66/blob/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/rakibhassanrh66/rakibhassanrh66/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" width="100%">
 </a>
 
-<p><em>Every coffee fuels the next line of code.</em></p>
-
-</div>
-
 ---
 
 <div align="center">
 
-<sub>Built on hard work and a bit of talent &mdash; <strong>Rakib Hassan</strong> · © 2026</sub>
+[![](https://komarev.com/ghpvc/?username=rakibhassanrh66&icon=6&color=4)](https://visitcount.itsvg.in)
+
+## 💰 You can help me by Donating
+
+[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/rakibhassa9)
 
 </div>
 

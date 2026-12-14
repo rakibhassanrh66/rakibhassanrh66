@@ -2,15 +2,15 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=soft&color=0:0f172a,100:14b8a6&height=180&section=header&text=Rakib%20Hassan&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Flutter%20Developer%20%C2%B7%20Offensive%20Security%20%C2%B7%20Network%20Enthusiast&descAlignY=58&descSize=16&descColor=e2e8f0)
 
-## 💫 About Me
+##  About Me
 
-🔭 I'm currently working on **Flutter** and **offensive security**
+ Slugging self motivation on **Full Stack Development**  **Server Management & Data Center MGMT** and clutching best passionate most importantly **Offensive Security**
 <br/>
-🌱 I'm currently learning **Quantum Computing** and **Reverse Engineering**
+ exploring some magnificent AURA subject alike **Quantum Computing** and **Reverse Engineering**
 <br/>
-⚡ Fun fact: I'm not the most talented or brilliant person out there. I'm learning... and I will be.
+ what i believe I'm not the most talented or brilliant person out there. I'm learning... and I will be.
 <br/>
-🕰️ Coding since 2018 — I lost the credentials to my original GitHub account and had to rebuild this profile from scratch, so the account itself is newer even though the journey isn't.
+ Wandering since 2018, I lost the credentials to my original GitHub account and had to rebuild this profile from scratch, so the account itself is newer even though the journey isn't.
 
 ## 🌐 Connect
 
